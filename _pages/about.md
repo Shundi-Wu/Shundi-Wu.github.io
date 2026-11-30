@@ -1,20 +1,19 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: Undergraduate in Software Engineering at <a href='https://www.sjtu.edu.cn/'>Shanghai Jiao Tong University</a>. Research Intern at <a href='https://www.microsoft.com/'>Microsoft</a> CoreAI.
 
 profile:
-  align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>School of Computer Science</p>
-    <p>Shanghai Jiao Tong University</p>
-    <p>Shanghai, China</p>
+    <p>Undergraduate, Software Engineering</p>
+    <p>School of Computer Science, <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a></p>
+    <p>Research Intern, <a href="https://www.microsoft.com/">Microsoft</a> CoreAI</p>
+    <p>Email: <a href="mailto:shundiwu@sjtu.edu.cn">shundiwu@sjtu.edu.cn</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: true # includes social icons under the name at the top of the page
 
 announcements:
   enabled: true # includes a list of news items
