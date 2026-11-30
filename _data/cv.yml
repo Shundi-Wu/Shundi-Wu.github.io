@@ -2,96 +2,71 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
+      value: Shundi Wu
+    - name: Email
+      value: <a href="mailto:shundiwu@sjtu.edu.cn">shundiwu@sjtu.edu.cn</a>
+    - name: GitHub
+      value: <a href="https://github.com/Shundi-Wu">github.com/Shundi-Wu</a>
     - name: Languages
-      value: English, German
+      value: English (CET-6)
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: B.Eng. in Software Engineering
+      institution: Shanghai Jiao Tong University, Shanghai, China
+      department: School of Computer Science
+      year: 2024 - 2028
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+        - "<b>Score:</b> 93.52/100, <b>Rank:</b> 1/93"
+        - "<b>Selected Courses:</b> Probability & Statistics (100), Linear Algebra (96.5), Computer Systems I & II (97, 96)"
 
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Research Intern, CoreAI
+      institution: Microsoft, Shanghai, China
+      year: 2026 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - "<b>Multi-Agent Systems:</b> Studying when and why teams of LLM agents beat single agents on hard, long-horizon software engineering tasks (e.g., ProgramBench, Terminal-Bench) under cost-matched comparisons."
+        - "<b>Unified Runtime:</b> Built a shared multi-agent runtime with team environments, inbox-style messaging, and fresh-environment grading, and reproduced existing collaboration protocols such as Agensh on top of it."
+        - "<b>Coordination Analysis:</b> Analyzing how coordination mechanisms such as work claiming and sustained exploration shape team behavior, to separate real organizational gains from extra compute."
+        - "<b>ExploreBench:</b> Proposed a benchmark that isolates repository exploration for coding agents: given a real issue, agents cite the code needed to fix it, without editing. Built its multi-agent labeling pipeline with human review, and evaluated production coding-agent CLIs across frontier models."
+    - title: Undergraduate Researcher, advised by <a href="http://yulunzhang.com/">Prof. Yulun Zhang</a>
+      institution: Shanghai Jiao Tong University, Shanghai, China
+      year: 2025 - Present
       description:
-        - Description 1.
-        - Description 2.
+        - "<b>LiveVSR:</b> Co-led a cover-guided one-step diffusion framework built on Wan2.1 that restores complete Live Photo videos; proposed correspondence-guided codebook injection for weakly matched regions, and built the training, inference, and evaluation pipeline in PyTorch."
+        - "<b>Real-World VSR:</b> Working on one-step diffusion for efficient real-world video super-resolution."
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Manuscripts
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: "ExploreBench: Measuring Whether Coding Agents Find What to Change and What to Understand"
+      description:
+        - "<b>First author</b> | <i>In preparation for ACL 2027</i>"
+    - title: "LiveVSR: Reviving Live Photos via Cover-Guided Video Super-Resolution"
+      description:
+        - "<b>Co-first author</b> | <i>Under review at ICLR 2027</i>"
+    - title: Accelerating Real-World Video Super-Resolution with One-Step Diffusion
+      description:
+        - "<b>First author</b> | <i>Under review at IEEE TPAMI</i>"
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2026
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - "<b>National Scholarship</b> (highest national academic honor), Ministry of Education, China"
+        - "<b>First Prize, National Finals</b>, Chinese Mathematics Competitions, Chinese Mathematical Society"
+    - year: 2025
       items:
-        - Max Planck Medal
+        - "<b>National Scholarship</b> (highest national academic honor), Ministry of Education, China"
 
-- title: Academic Interests
-  type: nested_list
+- title: Skills
+  type: map
   contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - name: Programming & ML
+      value: Python, C/C++, PyTorch, NumPy, OpenCV
+    - name: Systems & Tools
+      value: Linux, Git, Docker; coding agents (Copilot CLI, Claude Code, Codex)
