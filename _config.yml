@@ -9,14 +9,14 @@ last_name: Wu
 full_name: Shundi Wu
 contact_note: >
   Email is the best way to reach me.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: >- # ">-" folds the lines into one and drops the final newline, which would break the JSON in the Schema.org block
   Shundi Wu is an undergraduate in Software Engineering at Shanghai Jiao Tong University, working on LLM coding agents and video super-resolution.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Shundi Wu, Shanghai Jiao Tong University, coding agents, multi-agent systems, video super-resolution, diffusion models # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-#icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # the favicon, an image in /assets/img/ (an emoji also works in browsers, but search engines cannot read it)
 
 url: https://shundiwu.com # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
