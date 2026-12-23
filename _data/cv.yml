@@ -31,7 +31,6 @@
         - "<b>Multi-Agent Systems:</b> Studying when and why teams of LLM agents beat single agents on hard, long-horizon software engineering tasks (e.g., ProgramBench, Terminal-Bench) under cost-matched comparisons."
         - "<b>Unified Runtime:</b> Built a shared multi-agent runtime with team environments, inbox-style messaging, and fresh-environment grading, and reproduced existing collaboration protocols such as Agensh on top of it."
         - "<b>Coordination Analysis:</b> Analyzing how coordination mechanisms such as work claiming and sustained exploration shape team behavior, to separate real organizational gains from extra compute."
-        - "<b>ExploreBench:</b> Proposed a benchmark that isolates repository exploration for coding agents: given a real issue, agents cite the code needed to fix it, without editing. Built its multi-agent labeling pipeline with human review, and evaluated production coding-agent CLIs across frontier models."
     - title: Undergraduate Researcher, advised by <a href="http://yulunzhang.com/">Prof. Yulun Zhang</a>
       institution: Shanghai Jiao Tong University, Shanghai, China
       year: 2025 - Present
@@ -42,15 +41,9 @@
 - title: Manuscripts
   type: time_table
   contents:
-    - title: "ExploreBench: Measuring Whether Coding Agents Find What to Change and What to Understand"
-      description:
-        - "<b>First author</b> | <i>In preparation for ACL 2027</i>"
     - title: "LiveVSR: Reviving Live Photos via Cover-Guided Video Super-Resolution"
       description:
         - "<b>Co-first author</b> | <i>Accepted at ICLR 2027</i>"
-    - title: Accelerating Real-World Video Super-Resolution with One-Step Diffusion
-      description:
-        - "<b>First author</b> | <i>Under review at IEEE TPAMI</i>"
 
 - title: Honors and Awards
   type: time_table

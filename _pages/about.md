@@ -30,7 +30,7 @@ I am an undergraduate in Software Engineering at the School of Computer Science,
 
 My research spans two directions:
 
-- **LLM coding agents.** I study when and why teams of LLM agents beat single agents on hard, long-horizon software engineering tasks under cost-matched comparisons, and how coordination mechanisms shape team behavior. I am also building **ExploreBench**, a benchmark that isolates repository exploration for coding agents: given a real issue, can an agent find the code it needs to change and the code it needs to understand?
+- **LLM coding agents.** I study when and why teams of LLM agents beat single agents on hard, long-horizon software engineering tasks under cost-matched comparisons, and how coordination mechanisms shape team behavior.
 - **Video restoration with diffusion models.** I work on efficient, one-step diffusion for real-world video super-resolution, and on **LiveVSR**, which restores complete Live Photo videos using the high-quality cover frame as guidance.
 
 I am a two-time recipient of the National Scholarship and won First Prize in the National Finals of the Chinese Mathematics Competitions.
